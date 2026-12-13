@@ -1,0 +1,84 @@
+{
+  "created_at_local": "2026-12-13",
+  "printer_ip": "192.168.31.75",
+  "label": "ПЕРЕД заливкой restore-патча (A1-A4,A7)",
+  "soc": "01.01.03.04",
+  "files": [
+    {
+      "path": ".moonraker.conf.bkp",
+      "size": 501
+    },
+    {
+      "path": "box.cfg",
+      "size": 2321
+    },
+    {
+      "path": "crowsnest.conf",
+      "size": 2504
+    },
+    {
+      "path": "drying.conf",
+      "size": 706
+    },
+    {
+      "path": "fluidd.cfg",
+      "size": 15743
+    },
+    {
+      "path": "KAMP/Adaptive_Meshing.cfg",
+      "size": 13275
+    },
+    {
+      "path": "KAMP/KAMP_Settings.cfg",
+      "size": 3043
+    },
+    {
+      "path": "KAMP/Line_Purge.cfg",
+      "size": 7994
+    },
+    {
+      "path": "KAMP/Smart_Park.cfg",
+      "size": 3955
+    },
+    {
+      "path": "KAMP/Voron_Purge.cfg",
+      "size": 6848
+    },
+    {
+      "path": "klipper-macros-qd/gcode_macro.cfg",
+      "size": 36768
+    },
+    {
+      "path": "klipper-macros-qd/KAMP_Settings.cfg",
+      "size": 17041
+    },
+    {
+      "path": "MCU_ID.cfg",
+      "size": 117
+    },
+    {
+      "path": "moonraker.conf",
+      "size": 531
+    },
+    {
+      "path": "officiall_filas_list.cfg",
+      "size": 12738
+    },
+    {
+      "path": "printer.cfg",
+      "size": 13580
+    },
+    {
+      "path": "saved_variables.cfg",
+      "size": 1319
+    },
+    {
+      "path": "saved_variables.cfg.bak",
+      "size": 1308
+    },
+    {
+      "path": "timelapse.cfg",
+      "size": 22909
+    }
+  ]
+}
